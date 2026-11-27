@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // SPDX-FileCopyrightText: 2026 avtc <tarasenkov@gmail.com>
 
-import { Type } from "@earendil-works/pi-ai";
 import type { Theme } from "@earendil-works/pi-coding-agent";
 import { Key, matchesKey } from "@earendil-works/pi-tui";
+import { Type } from "typebox";
 import { describe, expect, it } from "vitest";
 import { AskUserQuestionComponent, type TUILike } from "../src/component.ts";
 import { InputSchema, OptionSchema, type Question, QuestionSchema, type Result, ResultSchema } from "../src/schema.ts";
